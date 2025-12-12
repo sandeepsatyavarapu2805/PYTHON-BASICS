@@ -14,5 +14,5 @@ print(tup[1:]) #prints the tuple contents from 1 to last
 print(tup[:7]) #prints the tuple from start to mentioned index
 
 #tuples functions
-print(tup.index(34)) #returns the index of the first occurrence of the mentioned
-print(tup.count(94)) #returns the occurences of the mentioned word,char,number
+print(tup.index(34)) #returns the index of the first occurrence of the mentioned number or string
+print(tup.count(94)) #returns the occurences of the mentioned number or string
