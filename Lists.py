@@ -1,4 +1,4 @@
-# A list serves as both array and structure
+# A list serves as array which can store both homogeneous and heterogeneous data
 
 marks = [56,76,54,33]
 
