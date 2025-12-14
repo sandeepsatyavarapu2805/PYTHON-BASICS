@@ -1,6 +1,5 @@
 # while loop
 i = 0
-
 n = int(input("Enter an integer : ")) # multiplicative table of a number n 
 while i<=12 :
     print(i,"times",n,"=",i*n)
