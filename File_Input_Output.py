@@ -8,6 +8,10 @@ print(data1,data2,sep="")
 print(data3)
 f.close()
 
+# a better way to open a file
+with open("Sum.py","r") as f :
+    output = f.read() # and it has a good side of always closing the file rather than we writing f.close()
+
 f = open("Hello.py","r")
 chars = f.read(15) # reads only 5 characters
 print(chars)
