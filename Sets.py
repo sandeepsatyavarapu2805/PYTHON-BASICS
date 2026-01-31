@@ -13,7 +13,7 @@ empty_set = set() # since if we keep {} with no elements interpreter takes it as
 
 #functions in set
 numbers.add("Hello")
-numbers.remove(2) # if wanted reomove thing is not there in set returns error for not getting error use discard to get none
+numbers.remove(2) # if wanted remove thing is not there in set returns error for not getting error use discard to get none
 print(numbers)
 
 print(numbers.pop(),numbers.pop()) # removes an arbitrary value from the set
