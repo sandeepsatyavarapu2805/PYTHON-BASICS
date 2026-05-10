@@ -5,7 +5,7 @@ class Car:
     def __init__(self,type):
         self.type = type
     
-    @staticmethod # it is a method that does not take in arguements from the class or inside the method along with self/cls
+    @staticmethod # it is a method that does not need any attributes of the object so it will not take self/cls
     def start():
         print("Car has started")
         
@@ -27,7 +27,8 @@ class Toyota(Car):
         self.car_name = name
         self.car_color = color
     
-    @classmethod # cls.__com_name gets translated into Toyota.__com_name(Toyota) 
+    @classmethod # cls.__com_name gets translated into Toyota.__com_name(Toyota)
+    # it is mostly used for alternative constructors
     def com_name(cls):
         print(cls.__com_name,end=" ")
 
