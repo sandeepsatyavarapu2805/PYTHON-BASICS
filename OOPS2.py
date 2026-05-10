@@ -18,7 +18,8 @@ class Car:
         print("Break has been pressed")
         
 class Toyota(Car):
-    __com_name = "Toyota" # double under dashes means that the data or method is private in the class not public they can be used inside or within the class only
+    # __ means that the data or method is private in the class not public they can be used inside or within the class only
+    __com_name = "Toyota" 
     
     def __init__(self,name,color,type):
         super().__init__(type) # super method in inheritance where the parent level constructor is called and it takes its input
@@ -36,6 +37,7 @@ class Toyota(Car):
 
 c1 = Toyota("Prius","Black","Diesel")
 c1.car_prop()
+c1.com_name() # this des not get executed since it is classmethod which is private and can be executed through other functions only
 
 c1.start()
 c1.brake()
